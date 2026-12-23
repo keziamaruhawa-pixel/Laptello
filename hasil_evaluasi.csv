@@ -1,0 +1,4 @@
+Algoritma,R2 Train,R2 Test,MAE Train (Euro),MAE Test (Euro),RMSE Train (Euro),RMSE Test (Euro),MAPE Test (%),Gap R2 (Train-Test)
+Gradient Boosting Regressor,0.9587,0.8897,110.9353,170.473,142.1463,233.9993,16.2383,0.069
+Random Forest Regressor,0.976,0.8737,66.1711,168.1142,108.2068,250.3465,14.8475,0.1023
+Linear Regression,0.9848,0.8188,41.6962,204.5669,86.2303,299.9028,21.0511,0.166
